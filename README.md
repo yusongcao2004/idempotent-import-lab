@@ -1,5 +1,7 @@
 # Idempotent import lab
 
+English · [简体中文](README.zh-CN.md) · [Deutsch](README.de.md)
+
 I use a SQLite ledger to check what happens when I import the same inventory receipts twice. Each receipt ID is unique across storage bins. If the bin, part and quantity match the stored receipt, I count it as a replay. If any value changes, I reject the whole batch. I also reject a receipt ID that appears twice in one CSV file, even when both rows agree.
 
 ## Try it
